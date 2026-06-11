@@ -137,10 +137,10 @@
 
 <div align="center">
 
-![](https://img.shields.io/badge/COMMITS-31-0a66c2?style=for-the-badge&labelColor=0d1117)
-![](https://img.shields.io/badge/PULL%20REQUESTS-5-0a66c2?style=for-the-badge&labelColor=0d1117)
-![](https://img.shields.io/badge/STARS-11-22d3ee?style=for-the-badge&labelColor=0d1117)
-![](https://img.shields.io/badge/REPOSITORIES-2-22d3ee?style=for-the-badge&labelColor=0d1117)
+![](https://img.shields.io/badge/PUBLIC%20REPOS-21-0a66c2?style=for-the-badge&labelColor=0d1117)
+![](https://img.shields.io/badge/FOCUS-RAG%20%26%20AGENTIC%20AI-0a66c2?style=for-the-badge&labelColor=0d1117)
+![](https://img.shields.io/badge/OPEN%20SOURCE-ACTIVE-22d3ee?style=for-the-badge&labelColor=0d1117)
+![](https://img.shields.io/badge/HACKATHONS-SIH%20%C2%B7%20SAMSUNG%20PRISM-22d3ee?style=for-the-badge&labelColor=0d1117)
 
 </div>
 
