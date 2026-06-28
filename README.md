@@ -80,6 +80,24 @@
 
 ---
 
+---
+
+## ⬡ FEATURED PROJECTS
+
+<div align="center">
+
+| PROJECT | DOMAIN | DESCRIPTION |
+|:---|:---|:---|
+| [**PROCASTO_AI**](https://github.com/jeevanshbhatia650-rgb/PROCASTO_AI) | Streaming Live RAG | Voice assistant for Samsung SmartThings with sub-200 ms retrieval head-start & multi-agent diagnosis |
+| [**OFFDOCK (`sathack`)**](https://github.com/jeevanshbhatia650-rgb/sathack) | Agentic Infrastructure | Distributed agentic containerization & MCP offloading architecture with strict JSON-Schema guardrails |
+| [**SIH26153 (`SIH_FINAL`)**](https://github.com/jeevanshbhatia650-rgb/SIH_FINAL) | Cyber AI + LangGraph | GNN + LSTM network attack forecasting engine with autonomous LangGraph SOC agents |
+| [**Attack Prompt RAG (`cybo`)**](https://github.com/jeevanshbhatia650-rgb/cybo) | AI Security | RAG-powered prompt-injection & network-attack analysis pipeline |
+| [**NexSense (`nexsense_`)**](https://github.com/jeevanshbhatia650-rgb/nexsense_) | Edge AI + Android | IoT food spoilage prediction exported to plain C (`model.h`) with Jetpack Compose app |
+
+</div>
+
+---
+
 ## ⬡ TECH STACK
 
 <div align="center">
