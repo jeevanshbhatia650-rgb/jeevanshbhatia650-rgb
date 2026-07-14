@@ -14,6 +14,12 @@
 
 </div>
 
+<div align="center">
+
+[Research](#-current-research) · [Projects](#-featured-projects) · [Tech Stack](#-tech-stack) · [Activity](#-engineering-activity) · [Connect](#-connect)
+
+</div>
+
 ---
 
 <div align="center">
