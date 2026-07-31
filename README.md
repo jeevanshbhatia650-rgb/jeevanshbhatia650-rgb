@@ -33,7 +33,7 @@
 ║  FOCUS     →   RAG · Agentic AI · Computer Vision           ║
 ║  RESEARCH  →   AI Security · Physical Prompt Injection      ║
 ║  HARDWARE  →   Raspberry Pi 5 · Edge AI                     ║
-║  STATUS    →   Building intelligent systems                 ║
+║  STATUS    →   Building RAG & Agentic AI systems            ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
