@@ -108,7 +108,7 @@
 
 <div align="center">
 
-**AI / ML CORE**
+**AI / ML & AGENTIC CORE**
 
 ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
 ![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=flat-square&logo=chainlink&logoColor=22d3ee)
